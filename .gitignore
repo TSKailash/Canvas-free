@@ -1,0 +1,84 @@
+# =============== OS ===============
+.DS_Store
+Thumbs.db
+
+# =============== Logs ===============
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =============== Dependency folders ===============
+node_modules/
+jspm_packages/
+.pnp/
+.pnp.js
+__pycache__/
+target/
+build/
+
+# =============== Environment variables ===============
+.env
+.env.*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =============== Frontend (React, Vite, Angular, etc) ===============
+dist/
+build/
+.cache/
+.next/
+out/
+coverage/
+.vite/
+.svelte-kit/
+.sass-cache/
+
+# =============== Backend (Java, Spring Boot, Python, etc) ===============
+*.class
+*.jar
+*.war
+*.iml
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# =============== IDEs and Editors ===============
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =============== OS-generated files ===============
+ehthumbs.db
+Icon?
+desktop.ini
+
+# =============== Misc ===============
+*.tgz
+*.zip
+*.tar
+*.gz
+
+# Ignore test coverage results
+coverage/
+*.lcov
+
+# =============== Git specific ===============
+.git/
+!.gitignore
+
+# =============== Docker ===============
+*.pid
+Dockerfile.*
+docker-compose*.yml
